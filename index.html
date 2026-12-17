@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Taylor &amp; Steve — 9.22.27 | Hvar, Croatia</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Lexend+Exa:wght@300;400&family=Lexend+Tera:wght@500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <header class="hero">
+      <div class="hero__bg" aria-hidden="true">
+        <img src="assets/images/hero-landscape.png" alt="" />
+      </div>
+      <div class="hero__content">
+        <h1 class="hero__title">
+          <span class="cap">T</span><span class="sm">AYLOR</span><span class="hero__break-mobile"></span>
+          <span class="conj">AND</span><span class="hero__break-mobile"></span>
+          <span class="cap">S</span><span class="sm">TEVE</span>
+        </h1>
+        <p class="hero__date">9.22.27</p>
+      </div>
+    </header>
+
+    <main class="paper-canvas gate-main">
+      <section class="gate-card" aria-labelledby="gate-heading">
+        <p class="gate-card__kicker">Hvar, Croatia &bull; Dalmatian Islands</p>
+        <h2 id="gate-heading" class="gate-card__heading">Enter Your Invitation Code</h2>
+        <p class="gate-card__desc">
+          Please enter the invitation code from your message to view your travel details, itinerary, and RSVP link.
+        </p>
+
+        <form id="invite-gate-form" class="gate-form" novalidate>
+          <label for="invite-code-input" class="visually-hidden" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);">
+            Invitation code
+          </label>
+          <input
+            id="invite-code-input"
+            class="gate-input"
+            type="text"
+            autocomplete="off"
+            autocapitalize="none"
+            spellcheck="false"
+            placeholder="Invitation code"
+            required
+          />
+          <button type="submit" class="gate-submit">Open Invitation</button>
+          <p id="invite-gate-error" class="gate-error" role="alert" aria-live="polite"></p>
+        </form>
+      </section>
+    </main>
+  </div>
+
+  <script src="js/config.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
